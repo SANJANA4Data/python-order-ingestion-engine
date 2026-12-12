@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+
+# Databases (SQLite)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Generated data / batch output files
+sample_data/
+data/
+*.csv
+!tests/data/*.csv
+batch_*.csv
+batch_*.json
+dirty_data/
+e2e_demo/
+e2e_final/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
